@@ -1,0 +1,12 @@
+RESUMO DE MÚLTIPLA RUNS:
+Quantidade de runs: 10
+
+Melhor valor global entre repetições = -1289.070
+Frequência de ocorrência desse melhor valor = 100.0%
+Coordenadas do melhor valor global (X, Y): (387.190, 432.692)
+Tempo médio de execução para cada run = 0 segundos
+Tempo_total de execução = 3 segundos
+
+PARAMETROS
+
+{'func': <function funcao_W25 at 0x00000215F93C1900>, 'pop_size': 100, 'chrom_bits': 16, 'lower': -500.0, 'upper': 500.0, 'crossover_rate': 0.9, 'mutation_rate': 0.03125, 'elitism': True, 'elitism_size': 3, 'max_gens': 100, 'patience': 50, 'seed': None, 'max': False}

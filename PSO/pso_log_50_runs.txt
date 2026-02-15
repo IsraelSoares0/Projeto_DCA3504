@@ -1,0 +1,8 @@
+RESUMO DE MÚLTIPLA RUNS:
+Quantidade de runs: 50
+
+Melhor valor global entre repetições = -1289.070
+Frequência de ocorrência desse melhor valor = 100.0%
+Coordenadas do melhor valor global (X, Y): (387.191, 432.690)
+Tempo médio de execução para cada run = 0 segundos
+Tempo_total de execução = 1 segundos
